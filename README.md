@@ -12,6 +12,8 @@
 
 Perch sits on top of Windows and replaces the three things you look at all day. The taskbar becomes a dock. The empty strip at the top of your screen becomes a notch that shows the time, the weather, your music and how your PC is doing. The Start button opens a menu of its own. Your apps, files and settings stay exactly where they are.
 
+In short: a free taskbar replacement for Windows 11 and Windows 10, with a magnifying dock like a Mac's, a notch like Dynamic Island, a holiday calendar and a Start menu with 94 designs.
+
 **33** notch designs · **21** whole themes · **4** calendar designs · **94** Start menu designs in **105** flavors · **3** dock styles · **6** icon styles and the Cloud set · **10** palettes · **2** looks · **$0**, at home or at work
 
 ## New in 1.1.12
